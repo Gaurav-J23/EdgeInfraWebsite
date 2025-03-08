@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EdgeInfra.Network</title>
+  <style>
+    /* BASIC RESETS & FONTS */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;
+      line-height: 1.5;
+    }
+    a {
+      text-decoration: none;
+      color: #333;
+    }
+    a:hover {
+      color: #0066ff; /* Hover color */
+    }
+
+    /* HEADER */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1em 2em;
+      background: #f9f9f9;
+      border-bottom: 1px solid #ddd;
+    }
+    .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+    nav a {
+      margin-left: 1.5em;
+      font-weight: 500;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4em 2em;
+      background: #ebf4ff; /* light bluish background */
+    }
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.5em;
+    }
+    .hero p {
+      font-size: 1.2em;
+      max-width: 700px;
+      margin-bottom: 1.5em;
+    }
+    .hero .cta-btn {
+      display: inline-block;
+      padding: 0.75em 1.5em;
+      background-color: #007bff;
+      color: #fff;
+      border-radius: 4px;
+      font-size: 1em;
+      transition: background 0.3s;
+    }
+    .hero .cta-btn:hover {
+      background-color: #0056cc;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+      padding: 4em 2em;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .about h2 {
+      font-size: 2em;
+      margin-bottom: 1em;
+      text-align: center;
+    }
+    .about p {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 2em;
+    }
+    .about-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2em;
+    }
+    .company-card {
+      flex: 1 1 200px;
+      max-width: 300px;
+      background: #f9f9f9;
+      padding: 1.5em;
+      text-align: center;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+    .company-card h3 {
+      margin-bottom: 0.5em;
+    }
+    .company-card p {
+      font-size: 0.95em;
+      margin-bottom: 1em;
+    }
+    .company-card a {
+      color: #007bff;
+      font-weight: bold;
+    }
+
+    /* SERVICES SECTION */
+    .services {
+      padding: 4em 2em;
+      background: #f2f2f2;
+    }
+    .services h2 {
+      text-align: center;
+      font-size: 2em;
+      margin-bottom: 1em;
+    }
+    .services p {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 2em;
+    }
+    .service-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2em;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .service-item {
+      flex: 1 1 250px;
+      background: #fff;
+      padding: 1.5em;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+    .service-item h3 {
+      margin-bottom: 0.5em;
+    }
+    .service-item p {
+      margin-bottom: 1em;
+    }
+    .service-item a {
+      display: inline-block;
+      margin-top: 0.5em;
+      padding: 0.5em 1em;
+      background: #007bff;
+      color: #fff;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+    .service-item a:hover {
+      background: #0056cc;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #f9f9f9;
+      padding: 1.5em 2em;
+      border-top: 1px solid #ddd;
+      text-align: center;
+    }
+    footer p {
+      margin-bottom: 0.5em;
+    }
+    footer .footer-links {
+      margin-top: 0.5em;
+    }
+    footer .footer-links a {
+      margin: 0 0.75em;
+      font-size: 0.9em;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav {
+        margin-top: 1em;
+      }
+      .about-cards,
+      .service-list {
+        flex-direction: column;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">EdgeInfra.Network</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <!-- Links pointing to subpages or placeholders -->
+      <a href="signon.html">Sign On</a>
+      <a href="provider.html">Provider</a>
+      <a href="consumer.html">Consumer</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Powering Next-Gen Infrastructure</h1>
+    <p>Your gateway to secure, reliable provider and consumer infrastructure solutions.</p>
+    <a href="#services" class="cta-btn">Explore Services</a>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <h2>About EdgeInfra.Network</h2>
+    <p>
+      We combine cutting-edge infrastructure solutions and technology partners to deliver robust, scalable systems for businesses of all sizes.
+    </p>
+    <div class="about-cards">
+      <!-- xSignon Card -->
+      <div class="company-card">
+        <h3>xSignon</h3>
+        <p>Single sign-on and identity management for secure user access.</p>
+        <a href="https://xsignon.com/" target="_blank">Visit xSignon</a>
+      </div>
+      <!-- Rubix Card -->
+      <div class="company-card">
+        <h3>Rubix</h3>
+        <p>Enterprise blockchain platform for secure, efficient transactions.</p>
+        <a href="https://rubix.net/" target="_blank">Visit Rubix</a>
+      </div>
+      <!-- Trie Network Card -->
+      <div class="company-card">
+        <h3>Trie Network</h3>
+        <p>Building a global decentralized network for next-gen apps.</p>
+        <a href="https://www.trie.network/" target="_blank">Visit Trie Network</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services" id="services">
+    <h2>Services</h2>
+    <p>
+      From foundational infrastructure to consumer-facing services, we offer the solutions you need to thrive in a fast-paced digital world.
+    </p>
+    <div class="service-list">
+      <!-- Infra Card -->
+      <div class="service-item">
+        <h3>Infra</h3>
+        <p>Modern, scalable infrastructure to power your applications globally.</p>
+        <a href="provider.html">Learn More</a>
+      </div>
+      <!-- Consumer Infra Card -->
+      <div class="service-item">
+        <h3>Consumer Infra</h3>
+        <p>User-facing solutions that deliver seamless experiences to your customers.</p>
+        <a href="consumer.html">View Consumer Solutions</a>
+      </div>
+      <!-- Security Card -->
+      <div class="service-item">
+        <h3>Security</h3>
+        <p>Enterprise-grade security that keeps your data and services protected.</p>
+        <a href="security.html">Security Solutions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 EdgeInfra.Network</p>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="provider.html">Provider</a>
+      <a href="consumer.html">Consumer</a>
+      <a href="signon.html">Sign On</a>
+    </div>
+  </footer>
+</body>
+</html>
