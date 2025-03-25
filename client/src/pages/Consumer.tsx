@@ -61,8 +61,8 @@ export default function Consumer() {
           <p className="text-xl text-gray-600 mb-8">
             Start building on powerful, decentralized infrastructure today.
           </p>
-          <a href="/signon">
-            <Button size="lg">Sign On Now</Button>
+          <a href="/become-provider">
+            <Button size="lg">Become a Provider</Button>
           </a>
         </div>
       </section>
