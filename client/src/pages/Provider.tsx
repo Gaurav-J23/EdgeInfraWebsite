@@ -62,7 +62,7 @@ export default function Provider() {
             Contact our team to learn more about our provider solutions.
           </p>
           <a href="/become-buyer">
-            <Button size="lg">Contact Sales</Button>
+            <Button size="lg">Become a Buyer</Button>
           </a>
         </div>
       </section>
