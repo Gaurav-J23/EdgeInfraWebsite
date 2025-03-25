@@ -8,6 +8,8 @@ import Provider from "@/pages/Provider";
 import Consumer from "@/pages/Consumer";
 import SignOn from "@/pages/SignOn";
 import Security from "@/pages/Security";
+import BecomeBuyer from "@/pages/BecomeBuyer";
+import BecomeProvider from "@/pages/BecomeProvider";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
@@ -22,6 +24,8 @@ function Router() {
           <Route path="/consumer" component={Consumer} />
           <Route path="/signon" component={SignOn} />
           <Route path="/security" component={Security} />
+          <Route path="/become-buyer" component={BecomeBuyer} />
+          <Route path="/become-provider" component={BecomeProvider} />
           <Route component={NotFound} />
         </Switch>
       </main>
