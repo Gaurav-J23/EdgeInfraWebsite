@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Users, Globe, Cpu } from "lucide-react";
+import Link from 'next/link';
 
 export default function Consumer() {
   return (
@@ -89,9 +90,11 @@ export default function Consumer() {
           <p className="text-xl text-gray-600 mb-8">
             Get started with our consumer infrastructure solutions.
           </p>
-          <Button size="lg" className="bg-purple-600 hover:bg-purple-700">
-            Request Demo
-          </Button>
+          <Link href="/become-provider">
+            <Button size="lg" className="bg-purple-600 hover:bg-purple-700">
+              Request Demo
+            </Button>
+          </Link>
         </div>
       </section>
     </div>
