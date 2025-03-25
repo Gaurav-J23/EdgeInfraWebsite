@@ -61,7 +61,9 @@ export default function Provider() {
           <p className="text-xl text-gray-600 mb-8">
             Contact our team to learn more about our provider solutions.
           </p>
-          <Link href="/become-buyer"><Button size="lg">Contact Sales</Button></Link>
+          <a href="/become-buyer">
+            <Button size="lg">Contact Sales</Button>
+          </a>
         </div>
       </section>
     </div>

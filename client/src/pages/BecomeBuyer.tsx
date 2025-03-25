@@ -39,7 +39,7 @@ export default function BecomeBuyer() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      <h1 className="text-4xl font-bold mb-8">Contact Sales</h1>
+      <h1 className="text-4xl font-bold mb-8">Become a Buyer</h1>
       
       <Card className="p-6 max-w-2xl mx-auto">
         <form onSubmit={handleSubmit} className="space-y-4">
