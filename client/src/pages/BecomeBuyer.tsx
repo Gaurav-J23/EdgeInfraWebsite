@@ -13,7 +13,7 @@ export default function BecomeBuyer() {
   });
   const [errors, setErrors] = useState({});
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const newErrors: Record<string, string> = {};
     
@@ -24,8 +24,30 @@ export default function BecomeBuyer() {
     if (!formData.comments) newErrors.comments = 'Comments are required';
 
     if (Object.keys(newErrors).length === 0) {
-      // Handle form submission here
-      console.log('Form submitted:', formData);
+      try {
+        const response = await fetch('/api/send-form', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(formData),
+        });
+        
+        if (response.ok) {
+          alert('Form submitted successfully!');
+          setFormData({
+            firstName: '',
+            lastName: '',
+            email: '',
+            companyName: '',
+            comments: ''
+          });
+        } else {
+          alert('Failed to submit form. Please try again.');
+        }
+      } catch (error) {
+        alert('Failed to submit form. Please try again.');
+      }
     } else {
       setErrors(newErrors);
     }
