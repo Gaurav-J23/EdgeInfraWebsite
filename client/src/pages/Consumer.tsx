@@ -62,7 +62,7 @@ export default function Consumer() {
             Start building on powerful, decentralized infrastructure today.
           </p>
           <a href="/become-provider">
-            <Button size="lg">Request Demo</Button>
+            <Button size="lg">Become a Provider</Button>
           </a>
         </div>
       </section>
