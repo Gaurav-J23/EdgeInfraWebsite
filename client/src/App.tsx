@@ -26,6 +26,7 @@ function Router() {
           <Route path="/security" component={Security} />
           <Route path="/become-buyer" component={BecomeBuyer} />
           <Route path="/become-provider" component={BecomeProvider} />
+          
           <Route component={NotFound} />
         </Switch>
       </main>

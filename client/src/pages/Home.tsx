@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-20">
+          <section className="bg-gradient-to-r from-blue-800 to-blue-950 text-white py-20">
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
             Powering Next-Gen Infrastructure
@@ -23,70 +23,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Partners Section */}
-      <section className="py-16 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center mb-12">Our Technology Partners</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <Card>
-              <CardContent className="p-6 text-center">
-                <SiOpenid className="w-12 h-12 mx-auto mb-4 text-blue-600" />
-                <h3 className="text-xl font-bold mb-2">xSignon</h3>
-                <p className="text-gray-600 mb-4">
-                  Secure identity management and single sign-on solutions for enterprise applications.
-                </p>
-                <a 
-                  href="https://xsignon.com" 
-                  target="_blank" 
-                  rel="noopener"
-                  className="text-blue-600 hover:text-blue-800 font-semibold"
-                >
-                  Learn More →
-                </a>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardContent className="p-6 text-center">
-                <SiBlockchaindotcom className="w-12 h-12 mx-auto mb-4 text-green-600" />
-                <h3 className="text-xl font-bold mb-2">Rubix</h3>
-                <p className="text-gray-600 mb-4">
-                  Enterprise blockchain platform enabling secure and efficient transactions.
-                </p>
-                <a 
-                  href="https://rubix.net" 
-                  target="_blank" 
-                  rel="noopener"
-                  className="text-green-600 hover:text-green-800 font-semibold"
-                >
-                  Learn More →
-                </a>
-              </CardContent>
-            </Card>
-
-            <Card>
-              <CardContent className="p-6 text-center">
-                <SiReact className="w-12 h-12 mx-auto mb-4 text-purple-600" />
-                <h3 className="text-xl font-bold mb-2">Trie Network</h3>
-                <p className="text-gray-600 mb-4">
-                  Decentralized network infrastructure for next-generation applications.
-                </p>
-                <a 
-                  href="https://www.trie.network" 
-                  target="_blank" 
-                  rel="noopener"
-                  className="text-purple-600 hover:text-purple-800 font-semibold"
-                >
-                  Learn More →
-                </a>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
       {/* Services Section */}
-      <section className="py-16">
+      <section className="py-16 bg-grey-300">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold text-center mb-12">Our Services</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -128,6 +66,69 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Partners Section - Dark Theme */}
+        <section className="bg-gradient-to-r from-slate-800 to-blue-950 text-white py-20">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center mb-12 text-white">Our Technology Partners</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <Card className="bg-gray-900 text-white">
+              <CardContent className="p-6 text-center">
+                <SiOpenid className="w-12 h-12 mx-auto mb-4 text-blue-400" />
+                <h3 className="text-xl font-bold mb-2">xSignon</h3>
+                <p className="text-gray-300 mb-4">
+                  Secure identity management and single sign-on solutions for enterprise applications.
+                </p>
+                <a 
+                  href="https://xsignon.com" 
+                  target="_blank" 
+                  rel="noopener"
+                  className="text-blue-400 hover:text-blue-200 font-semibold"
+                >
+                  Learn More →
+                </a>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-gray-900 text-white">
+              <CardContent className="p-6 text-center">
+                <SiBlockchaindotcom className="w-12 h-12 mx-auto mb-4 text-green-400" />
+                <h3 className="text-xl font-bold mb-2">Rubix</h3>
+                <p className="text-gray-300 mb-4">
+                  Enterprise blockchain platform enabling secure and efficient transactions.
+                </p>
+                <a 
+                  href="https://rubix.net" 
+                  target="_blank" 
+                  rel="noopener"
+                  className="text-green-400 hover:text-green-200 font-semibold"
+                >
+                  Learn More →
+                </a>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-gray-900 text-white">
+              <CardContent className="p-6 text-center">
+                <SiReact className="w-12 h-12 mx-auto mb-4 text-purple-400" />
+                <h3 className="text-xl font-bold mb-2">Trie Network</h3>
+                <p className="text-gray-300 mb-4">
+                  Decentralized network infrastructure for next-generation applications.
+                </p>
+                <a 
+                  href="https://www.trie.network" 
+                  target="_blank" 
+                  rel="noopener"
+                  className="text-purple-400 hover:text-purple-200 font-semibold"
+                >
+                  Learn More →
+                </a>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
     </div>
   );
-}
+};
+
